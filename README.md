@@ -330,11 +330,31 @@ Data directories (Data, Results) are excluded from version control to keep the r
 
 ## 7. Citation
 
-If you use this code or analysis in your research, please cite the corresponding article (reference to be added when available).
+Bakenova et al. [Delay-Driven Information Diffusion in Telegram: Modeling, Empirical Analysis, and the Limits of Competition](https://doi.org/10.3390/bdcc10010030). *Big Data and Cognitive Computing* (2026).
+
+<details>
+<summary>Cite the article (BibTeX)</summary>
+
+```bibtex
+@article{bakenova2026telegram,
+  author  = {Bakenova, Kamila and Kuznetsov, Oleksandr and Shaikhanova, Aigul and Cherkaskyi,
+             Davyd and Khrushkov, Borys and Chernushevych, Valentyn},
+  title   = {{Delay-Driven Information Diffusion in Telegram: Modeling, Empirical Analysis, and
+             the Limits of Competition}},
+  journal = {Big Data and Cognitive Computing},
+  year    = {2026},
+  volume  = {10},
+  number  = {1},
+  pages   = {30},
+  doi     = {10.3390/bdcc10010030}
+}
+```
+
+</details>
 
 ### 8. Acknowledgments
 
-- Baumgartner, J., Zannettou, S., Squire, M. and Blackburn, J. for providing the OThe Pushshift Telegram Dataset (https://zenodo.org/records/3607497)
+- Baumgartner, J., Zannettou, S., Squire, M. and Blackburn, J. for providing the Pushshift Telegram Dataset (https://zenodo.org/records/3607497)
 - All contributors and users of this system
 
 ### 9. Contact
